@@ -1,0 +1,13 @@
+{
+  "id": "vmc-signals",
+  "title": "VMC Signals",
+  "description": "Levante a mão ou avise que já volta pela lista de jogadores.",
+  "version": "0.2.1",
+  "compatibility": {
+    "minimum": "14"
+  },
+  "styles": ["styles/signals.css"],
+  "esmodules": [
+    "scripts/main.mjs"
+  ]
+}

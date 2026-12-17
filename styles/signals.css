@@ -1,0 +1,43 @@
+#players .vmc-signals {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 5px;
+  margin: 7px 0 3px;
+  flex: none;
+}
+#players .vmc-signals button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  height: 28px;
+  padding: 0 4px;
+  border-radius: 5px;
+  font: inherit;
+  color: inherit;
+  background: color-mix(in srgb, currentColor 7%, transparent);
+  border: 1px solid color-mix(in srgb, currentColor 25%, transparent);
+}
+#players .vmc-signals button i { margin: 0; }
+#players .vmc-signals button:hover,
+#players .vmc-signals button:focus-visible { border-color: var(--signal-color); }
+#players .vmc-signals button[aria-pressed="true"],
+#players .vmc-signal {
+  background: var(--signal-color);
+  color: #18202b;
+  font-weight: bold;
+}
+#players .vmc-signal {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  margin-left: auto;
+}
+#players :is(.vmc-signals button, .vmc-signal)[data-signal="hand"] { --signal-color: #ffcc63; }
+#players :is(.vmc-signals button, .vmc-signal)[data-signal="away"] { --signal-color: #90d7ff; }
+#players .vmc-signals button:disabled { opacity: 0.5; cursor: wait; }
+#players .vmc-signals:has(.vmc-test) { grid-template-columns: 1fr 1.25fr 26px; }
+#players .vmc-test { --signal-color: currentColor; }
